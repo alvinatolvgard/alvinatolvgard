@@ -18,10 +18,10 @@ Git, Github, Agile (Scrum), AI-assisted development
 ## Currently studying
 ### Frontendutvecklare @ EC Utbildning (2025 - ongoing)
 Completed so far: 
-HTML, CSS, JavaScript, React, responsive design, UX/UI design, accessibility (WCAG), HTTP, SQL, Node.js/Express, PostgreSQL, agile methods, Git & Github workflows, AI-assisted development.
+HTML, CSS, JavaScript, React, responsive design, UX/UI design, accessibility (WCAG), HTTP, SQL, Node.js/Express, PostgreSQL, agile methods, Git & Github workflows, web API, AI-assisted development.
 
 Coming up:
-C#, ASP.NET Core, Entity Framework, Angular, TypeScript, state management, Web API.
+C#, ASP.NET Core, Entity Framework, Angular, TypeScript, state management.
 
 ## Looking for
 I'm actively looking for a frontend internship (LIA) från 16 November 2026 to 7 May 2027. If you're based in or around Piteå, feel free to reach out!
